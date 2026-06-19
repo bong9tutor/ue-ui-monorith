@@ -1,0 +1,21 @@
+# Unreal Engine 생성 폴더 (에디터/빌드가 자동 생성)
+Binaries/
+Build/
+DerivedDataCache/
+Intermediate/
+Saved/
+
+# Visual Studio / IDE
+.vs/
+.vsconfig
+*.VC.db
+*.opensdf
+*.sdf
+*.sln
+*.suo
+*.xcodeproj
+*.xcworkspace
+
+# 플러그인의 생성 폴더
+Plugins/**/Binaries/
+Plugins/**/Intermediate/

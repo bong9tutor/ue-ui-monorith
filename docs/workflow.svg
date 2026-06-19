@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 510" width="960" height="510" role="img" aria-label="UE UI Monolith 단계별 실행 단계">
+  <style>
+    text { font-family: 'Segoe UI', 'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif; }
+    .title { font-size: 22px; font-weight: 700; fill: #1E293B; }
+    .phase { font-size: 13px; font-weight: 600; fill: #64748B; }
+    .num { font-size: 15px; font-weight: 700; fill: #ffffff; }
+    .pill { font-size: 12px; font-weight: 600; }
+    .ttl { font-size: 16px; font-weight: 700; fill: #1E293B; }
+    .out { font-size: 12.5px; fill: #64748B; }
+    .leg { font-size: 13px; fill: #475569; }
+  </style>
+
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="8" refX="8" refY="3" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0,0 L8,3 L0,6 Z" fill="#94A3B8"/>
+    </marker>
+  </defs>
+
+  <!-- canvas -->
+  <rect x="0" y="0" width="960" height="510" rx="16" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+
+  <!-- header -->
+  <text class="title" x="480" y="44" text-anchor="middle">전체 실행 단계</text>
+  <text class="phase" x="44" y="86">STEP 1-4 · 이미지 제작 &amp; 가공</text>
+
+  <!-- arrows: top row -->
+  <line x1="247" y1="164" x2="263" y2="164" stroke="#94A3B8" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="471" y1="164" x2="487" y2="164" stroke="#94A3B8" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="695" y1="164" x2="711" y2="164" stroke="#94A3B8" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- elbow: step 4 -> step 5 -->
+  <path d="M816 230 L816 252 L310 252 L310 292" fill="none" stroke="#94A3B8" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- Card 1 : ChatGPT -->
+  <g transform="translate(44,98)">
+    <rect width="200" height="132" rx="12" fill="#ffffff" stroke="#0E8C6D" stroke-width="2"/>
+    <circle cx="28" cy="30" r="16" fill="#0E8C6D"/>
+    <text class="num" x="28" y="35" text-anchor="middle">1</text>
+    <rect x="52" y="18" width="62" height="24" rx="12" fill="#E3F6F0"/>
+    <text class="pill" x="83" y="34" text-anchor="middle" fill="#0B6B53">ChatGPT</text>
+    <text class="ttl" x="18" y="84">컨셉 이미지 생성</text>
+    <text class="out" x="18" y="114">→ 컨셉 이미지</text>
+  </g>
+
+  <!-- Card 2 : ChatGPT -->
+  <g transform="translate(268,98)">
+    <rect width="200" height="132" rx="12" fill="#ffffff" stroke="#0E8C6D" stroke-width="2"/>
+    <circle cx="28" cy="30" r="16" fill="#0E8C6D"/>
+    <text class="num" x="28" y="35" text-anchor="middle">2</text>
+    <rect x="52" y="18" width="62" height="24" rx="12" fill="#E3F6F0"/>
+    <text class="pill" x="83" y="34" text-anchor="middle" fill="#0B6B53">ChatGPT</text>
+    <text class="ttl" x="18" y="76">Component</text>
+    <text class="ttl" x="18" y="98">이미지 생성</text>
+    <text class="out" x="18" y="118">→ 컴포넌트 시트</text>
+  </g>
+
+  <!-- Card 3 : Claude -->
+  <g transform="translate(492,98)">
+    <rect width="200" height="132" rx="12" fill="#ffffff" stroke="#C2603C" stroke-width="2"/>
+    <circle cx="28" cy="30" r="16" fill="#C2603C"/>
+    <text class="num" x="28" y="35" text-anchor="middle">3</text>
+    <rect x="52" y="18" width="54" height="24" rx="12" fill="#FBEDE6"/>
+    <text class="pill" x="79" y="34" text-anchor="middle" fill="#A84E2E">Claude</text>
+    <text class="ttl" x="18" y="84">투명 이미지 변환</text>
+    <text class="out" x="18" y="114">→ 투명 PNG</text>
+  </g>
+
+  <!-- Card 4 : Claude -->
+  <g transform="translate(716,98)">
+    <rect width="200" height="132" rx="12" fill="#ffffff" stroke="#C2603C" stroke-width="2"/>
+    <circle cx="28" cy="30" r="16" fill="#C2603C"/>
+    <text class="num" x="28" y="35" text-anchor="middle">4</text>
+    <rect x="52" y="18" width="54" height="24" rx="12" fill="#FBEDE6"/>
+    <text class="pill" x="79" y="34" text-anchor="middle" fill="#A84E2E">Claude</text>
+    <text class="ttl" x="18" y="84">개별 이미지 분리</text>
+    <text class="out" x="18" y="114">→ 개별 에셋</text>
+  </g>
+
+  <!-- phase 2 label -->
+  <text class="phase" x="170" y="282">STEP 5-6 · 위젯 생성 (Monolith MCP)</text>
+
+  <!-- arrow: bottom row -->
+  <line x1="453" y1="366" x2="507" y2="366" stroke="#94A3B8" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- Card 5 : Claude (install) -->
+  <g transform="translate(170,296)">
+    <rect width="280" height="140" rx="12" fill="#ffffff" stroke="#C2603C" stroke-width="2"/>
+    <circle cx="28" cy="30" r="16" fill="#C2603C"/>
+    <text class="num" x="28" y="35" text-anchor="middle">5</text>
+    <rect x="52" y="18" width="54" height="24" rx="12" fill="#FBEDE6"/>
+    <text class="pill" x="79" y="34" text-anchor="middle" fill="#A84E2E">Claude</text>
+    <text class="ttl" x="18" y="84">Monolith 설치 &amp; 연결</text>
+    <text class="out" x="18" y="120">→ MCP 서버 (포트 9316)</text>
+  </g>
+
+  <!-- Card 6 : Claude + Monolith -->
+  <g transform="translate(510,296)">
+    <rect width="280" height="140" rx="12" fill="#ffffff" stroke="#5457E5" stroke-width="2"/>
+    <circle cx="28" cy="30" r="16" fill="#5457E5"/>
+    <text class="num" x="28" y="35" text-anchor="middle">6</text>
+    <rect x="52" y="18" width="132" height="24" rx="12" fill="#ECEDFD"/>
+    <text class="pill" x="118" y="34" text-anchor="middle" fill="#4346D4">Claude + Monolith</text>
+    <text class="ttl" x="18" y="84">위젯 생성 &amp; 수정</text>
+    <text class="out" x="18" y="120">→ UMG / CommonUI 위젯</text>
+  </g>
+
+  <!-- legend -->
+  <circle cx="172" cy="478" r="6" fill="#0E8C6D"/>
+  <text class="leg" x="186" y="482">ChatGPT · 이미지 생성</text>
+  <circle cx="420" cy="478" r="6" fill="#C2603C"/>
+  <text class="leg" x="434" y="482">Claude · 가공 &amp; 지시</text>
+  <circle cx="660" cy="478" r="6" fill="#5457E5"/>
+  <text class="leg" x="674" y="482">Monolith · MCP 위젯</text>
+</svg>
